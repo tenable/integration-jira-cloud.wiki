@@ -30,18 +30,14 @@ Navigate to the directory where Python is installed and run
      - pip install gitpython
 
 ### Installation Instructions
-1. Repeat steps 1-3 as shown above
-   - Create an API token from your Atlassian account:
-   - Create a Project - LeadAccount ID from your Atlassian account
-   - Create an Access & Secret key for your Tenable.io Account
 
-2. Create a Python Virtual Environment & install YAML using the pip command
+1. Create a Python Virtual Environment & install YAML using the pip command
    - Create a virtual environment:
-     - .\python.exe -m venv <your venv name>
+     - .\python.exe -m venv [your venv name]
    - Activate your virtual environment
-     - .\ <your venv name>\Scripts\activate
+     - .\ [your venv name]\Scripts\activate
    - Change into the virtual environment
-     - cd .\,your venv name>\
+     - cd .\ [your venv name]\
    - Install YAML via the pip command
      - pip3 install pyyaml
    - Clone the git repo 
