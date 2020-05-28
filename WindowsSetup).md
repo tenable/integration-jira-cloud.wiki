@@ -42,10 +42,9 @@ Navigate to the directory where Python is installed and run
      - .\ <your venv name>\Scripts\activate
    - Change into the virtual environment
      - cd .\,your venv name>\
-Install YAML via the pip command
-pip3 install pyyaml
- Clone the git repo 
-git clone https://github.com/tenable/integration-jira-cloud.git
-
+   - Install YAML via the pip command
+     - pip3 install pyyaml
+   - Clone the git repo 
+     - git clone https://github.com/tenable/integration-jira-cloud.git
 
 *Note if for any reason you cannot clone the git repot via the powershell terminal you may have to do this in the git lab User Interface.
