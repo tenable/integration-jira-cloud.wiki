@@ -10,18 +10,19 @@
 7.  Clone the git repo
 8.  git clone https://github.com/tenable/integration-jira-cloud.git
 
--yum install epel-release
-yum install python34 python-pip
+The same process as outlined for MacOS is followed by substituting the following Centos7 specific commands    
+  - -yum install epel-release
+  - -yum install python34 python-pip
 For other linux Operating Systems - add additional repos that would include python 3 and python-pip packages. This will vary from different flavors of the linux OS but the idea is the same. Below is the ubuntu equivalent 
-$ sudo apt-get install software-properties-common
-$ sudo add-apt-repository ppa:deadsnakes/ppa
-$ sudo apt-get update
-$ sudo apt-get install python3.6
+  - $ sudo apt-get install software-properties-common
+  - $ sudo add-apt-repository ppa:deadsnakes/ppa
+  - $ sudo apt-get update
+  - $ sudo apt-get install python3.6
 
-pip install -U pip
-pip install -U virtualenv
-virtaulenv --python=python3.x <env_name>
-cd env_name && source bin/activate
-pip3 install pyyaml
-pip3 install /root/<venv>/integration-jira-cloud
-Tenable-jira /path to yaml file/jira-cloud.yaml
+### pip install -U pip
+  - pip install -U virtualenv
+  - virtaulenv --python=python3.x <env_name>
+  - cd env_name && source bin/activate
+  - pip3 install pyyaml
+  - pip3 install /root/<venv>/integration-jira-cloud
+  - Tenable-jira /path to yaml file/jira-cloud.yaml
