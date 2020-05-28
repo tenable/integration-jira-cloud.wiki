@@ -12,8 +12,11 @@
 
 The same process as outlined for MacOS is followed by substituting the following Centos7 specific commands    
   - -yum install epel-release
-  - -yum install python34 python-pip
-For other linux Operating Systems - add additional repos that would include python 3 and python-pip packages. This will vary from different flavors of the linux OS but the idea is the same. Below is the ubuntu equivalent 
+  - -yum install python34 python-pip  
+### For other linux Operating Systems  
+Add additional repos that would include python 3 and python-pip packages. This will vary from different flavors of the linux OS but the idea is the same  
+
+Below is the ubuntu equivalent:
   - $ sudo apt-get install software-properties-common
   - $ sudo add-apt-repository ppa:deadsnakes/ppa
   - $ sudo apt-get update
